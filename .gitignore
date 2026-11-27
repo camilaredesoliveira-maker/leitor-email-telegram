@@ -1,0 +1,7 @@
+.env
+vistos.json
+monitor.log
+venv/
+.venv/
+__pycache__/
+*.pyc

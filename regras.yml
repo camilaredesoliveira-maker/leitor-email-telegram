@@ -1,0 +1,43 @@
+# Regras do monitor de e-mails.
+# Edite à vontade; não precisa mexer no código.
+# Não faz diferença entre maiúsculas/minúsculas nem acentos.
+# Um item casa se estiver CONTIDO no endereço do remetente (ou no assunto).
+
+# 1) PROTEGIDOS: nunca serão marcados como descartáveis (têm prioridade sobre tudo).
+#    Coloque aqui faculdade, banco, trabalho, etc.
+remetentes_protegidos:
+  - senac.br
+  - senacrs.com.br
+  - unisenac.com.br
+  - blackboard.com
+  - github.com
+  - google.com
+
+# 2) Remetentes que você considera inúteis (domínio ou endereço).
+remetentes_inuteis:
+  - nike.com
+  - netshoes.com
+  - centauro.com.br
+  - americanas.com
+  - mkt.magalu.com
+  - tiktok.com
+  - adidas.com
+
+# 3) Palavras-chave no ASSUNTO que indicam propaganda.
+palavras_chave_assunto:
+  - promoção
+  - oferta
+  - desconto
+  - frete grátis
+  - últimas horas
+  - black friday
+  - peças
+  - flash friday
+  - assine
+  - black chegou
+  - publicação
+
+# 4) Detecção automática de newsletters pelo cabeçalho List-Unsubscribe.
+#    Cuidado: alguns e-mails legítimos também têm esse cabeçalho; por isso a
+#    lista de protegidos acima é importante. Coloque false para desligar.
+detectar_newsletter: true
