@@ -184,7 +184,7 @@ def conectar_imap(cfg):
 def buscar_emails_recentes(imap, dias):
     """Busca os e-mails dos últimos N dias baixando apenas os cabeçalhos."""
     desde = datetime.now() - timedelta(days=dias)
-    # O IMAP exige mês em inglês; montamos na mão para não depender do idioma do PC
+    # O IMAP exige mês em inglês; foi montado na mão para não depender do idioma do PC
     data_imap = f"{desde.day:02d}-{MESES_IMAP[desde.month - 1]}-{desde.year}"
 
     status, dados = imap.uid("SEARCH", None, "SINCE", data_imap)
@@ -254,7 +254,6 @@ def executar_ciclo(cfg, regras, estado):
             except Exception:
                 pass
     except (imaplib.IMAP4.error, OSError, RuntimeError) as erro:
-        # IMAP4.error = login recusado etc.; OSError cobre timeout/queda de rede/SSL
         _registrar_falha(cfg, estado, f"Falha no Gmail: {type(erro).__name__}: {erro}")
         return
 
