@@ -72,8 +72,8 @@ no log mensagens de erro que contenham o token do bot.
 
 # 5. Demonstração (Resultados)
 
-> - `docs/telegram-aviso.png` — aviso recebido no Telegram
-> - `docs/log-execucao.png` — terminal mostrando o ciclo rodando
+![Aviso recebido no Telegram](docs/telegram-aviso.png)
+![Log de execução no terminal](docs/log-execucao.png)
 
 Exemplo da mensagem recebida:
 

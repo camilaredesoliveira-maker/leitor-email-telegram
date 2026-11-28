@@ -2,7 +2,7 @@
 """
 Leitor de E-mails Descartáveis no Telegram
 
-O que eeste script faz, em uma frase:
+O que este script faz:
     A cada X minutos ele olha a caixa de entrada do Gmail (via IMAP), decide
     se cada e-mail novo é "descartável" usando as regras do arquivo regras.yml
     e, se for, avisa no Telegram que você pode exluí-lo.
